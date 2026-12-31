@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.istorychnirozumy.vartovipravdy.renaissance",
+      "sha256_cert_fingerprints": [
+        "37:CB:EC:D9:69:94:CC:54:AC:D2:83:D1:3A:41:95:11:11:D8:2F:4E:5B:B4:3D:1F:CB:1E:83:8F:EA:33:26:9E"
+      ]
+    }
+  }
+]
